@@ -1,0 +1,11 @@
+{
+  "name": "order-summary-component",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node scripts/check-requirements.mjs",
+    "set-submit": "node scripts/create-submit-file.mjs"
+  }
+}
